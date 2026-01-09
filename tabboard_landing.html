@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TabBoard - The Productivity OS for Your Browser</title>
+    <link rel="stylesheet" href="css/main.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Nav -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <i class="fa-solid fa-layer-group" style="color: var(--primary);"></i> TabBoard
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#productivity">Productivity</a></li>
+                    <li><a href="#stack">Tech Stack</a></li>
+                    <li><a href="privacy.html">Privacy</a></li>
+                    <li><a href="#download">Download</a></li>
+                </ul>
+                <a href="#download" class="btn-glow">Get It Free</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Unlock Your <span class="text-gradient">Browser Superpowers</span></h1>
+                <p>The privacy-first, offline-capable productivity dashboard. Manage tabs, tasks, notes, and focus
+                    sessions without leaving your new tab.</p>
+                <div style="display: flex; gap: 1rem; justify-content: center;">
+                    <a href="#download" class="btn-glow" style="padding: 1rem 2rem; font-size: 1.1rem;">
+                        <i class="fa-brands fa-chrome"></i> Add to Chrome
+                    </a>
+                </div>
+            </div>
+
+            <!-- 3D Browser Showcase -->
+            <div class="hero-wrapper">
+                <div class="hero-browser browser-frame" id="heroBrowser">
+                    <div class="browser-header">
+                        <div class="traffic-light red"></div>
+                        <div class="traffic-light yellow"></div>
+                        <div class="traffic-light green"></div>
+                        <div class="address-bar"></div>
+                    </div>
+                    <div class="browser-content">
+                        <img src="screenshoots/dashboard1.jpg" alt="TabBoard Dashboard Main View">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+
+        <!-- Feature 1: Tab Management -->
+        <section class="section feature-section" id="features">
+            <div class="feature-text">
+                <h2>Tabs shouldn't be<br><span class="text-gradient">chaotic.</span></h2>
+                <p class="feature-description">Stop drowning in tabs. Organize your browsing into dedicated boards and
+                    folders with intuitive drag-and-drop.</p>
+
+                <div class="feature-grid">
+                    <div class="mini-feature">
+                        <h3><i class="fa-solid fa-folder-open" style="color: #60a5fa;"></i> Boards & Folders</h3>
+                        <p>Group related tabs into named collections.</p>
+                    </div>
+                    <div class="mini-feature">
+                        <h3><i class="fa-solid fa-up-down-left-right" style="color: #c084fc;"></i> Drag & Drop</h3>
+                        <p>Powered by dnd-kit for smooth organization.</p>
+                    </div>
+                    <div class="mini-feature">
+                        <h3><i class="fa-solid fa-trash-can" style="color: #f472b6;"></i> Smart Cleanup</h3>
+                        <p>Delete folders whilst saving or closing tabs.</p>
+                    </div>
+                    <div class="mini-feature">
+                        <h3><i class="fa-solid fa-magnifying-glass" style="color: #34d399;"></i> Global Search</h3>
+                        <p>Find any tab or bookmark instantly.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="highlight-image">
+                <div class="browser-frame">
+                    <div class="browser-header">
+                        <div class="traffic-light red"></div>
+                        <div class="traffic-light yellow"></div>
+                        <div class="traffic-light green"></div>
+                    </div>
+                    <div class="browser-content">
+                        <img src="screenshoots/Boards.jpg" alt="Tab Boards Organization">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Feature 2: Task Management (Reversed) -->
+        <section class="section feature-section reversed">
+            <div class="feature-text">
+                <h2>Plan your day<br><span class="text-gradient">in context.</span></h2>
+                <p class="feature-description">Why switch apps to see your to-do list? Manage your tasks right where you
+                    work. Link tabs directly to tasks for instant context switching.</p>
+
+                <div class="feature-grid">
+                    <div class="mini-feature">
+                        <h3><i class="fa-solid fa-list-check" style="color: #fbbf24;"></i> Kanban Board</h3>
+                        <p>Visualize progress with customizable columns.</p>
+                    </div>
+                    <div class="mini-feature">
+                        <h3><i class="fa-solid fa-link" style="color: #2dd4bf;"></i> Linked Tabs</h3>
+                        <p>Associate URLs with specific tasks.</p>
+                    </div>
+                    <div class="mini-feature">
+                        <h3><i class="fa-solid fa-pen-to-square" style="color: #a78bfa;"></i> Rich Details</h3>
+                        <p>Desciptions, checklists, and due dates.</p>
+                    </div>
+                    <div class="mini-feature">
+                        <h3><i class="fa-regular fa-square-check" style="color: #f87171;"></i> Task Persistence</h3>
+                        <p>Never lose track of your work again.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="highlight-image">
+                <div class="browser-frame">
+                    <div class="browser-header">
+                        <div class="traffic-light red"></div>
+                        <div class="traffic-light yellow"></div>
+                        <div class="traffic-light green"></div>
+                    </div>
+                    <div class="browser-content">
+                        <img src="screenshoots/today with all features.jpg" alt="Rich Task Management">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Feature 3: Focus Mode -->
+        <section class="section feature-section" id="productivity">
+            <div class="feature-text">
+                <h2>Deep Work,<br><span class="text-gradient">On Demand.</span></h2>
+                <p class="feature-description">A built-in Pomodoro timer that stays with you across the web. Track your
+                    focus sessions and analyze your productivity.</p>
+
+                <div class="feature-grid">
+                    <div class="mini-feature">
+                        <h3><i class="fa-regular fa-clock" style="color: #f43f5e;"></i> Persistent Timer</h3>
+                        <p>Runs in the background while you browse.</p>
+                    </div>
+                    <div class="mini-feature">
+                        <h3><i class="fa-solid fa-chart-line" style="color: #22c55e;"></i> Analytics</h3>
+                        <p>Visualize your daily focus metrics.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="highlight-image">
+                <div class="browser-frame">
+                    <div class="browser-header">
+                        <div class="traffic-light red"></div>
+                        <div class="traffic-light yellow"></div>
+                        <div class="traffic-light green"></div>
+                    </div>
+                    <div class="browser-content">
+                        <img src="screenshoots/Pomodorow.jpg" alt="Focus Timer and Analytics">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tech Stack Bento -->
+        <section class="bento-section" id="stack">
+            <div class="bento-header">
+                <h2>Built with <span class="text-gradient">Modern Tech</span></h2>
+                <p style="color: var(--gray);">Engineered for speed, privacy, and reliability.</p>
+            </div>
+            <div class="bento-grid">
+                <div class="bento-card">
+                    <i class="fa-brands fa-react fa-2x" style="color: #61dafb; margin-bottom: 1rem;"></i>
+                    <h3>React 19</h3>
+                    <p style="color: var(--gray); font-size: 0.9rem;">Using the latest features for optimal performance.
+                    </p>
+                </div>
+                <div class="bento-card">
+                    <i class="fa-solid fa-database fa-2x" style="color: #fcd34d; margin-bottom: 1rem;"></i>
+                    <h3>IndexedDB</h3>
+                    <p style="color: var(--gray); font-size: 0.9rem;">Client-side storage. Your data never leaves your
+                        device.</p>
+                </div>
+                <div class="bento-card">
+                    <i class="fa-brands fa-css3-alt fa-2x" style="color: #3b82f6; margin-bottom: 1rem;"></i>
+                    <h3>Tailwind-Free</h3>
+                    <p style="color: var(--gray); font-size: 0.9rem;">Custom, hand-crafted CSS for a unique identity.
+                    </p>
+                </div>
+                <div class="bento-card">
+                    <i class="fa-solid fa-bolt fa-2x" style="color: #eab308; margin-bottom: 1rem;"></i>
+                    <h3>Vite</h3>
+                    <p style="color: var(--gray); font-size: 0.9rem;">Instant build times and HMR.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="section" id="download" style="text-align: center; padding: 100px 0;">
+            <h2 style="font-size: 3rem; margin-bottom: 1.5rem;">Ready to upgrade your workflow?</h2>
+            <p style="color: var(--gray); margin-bottom: 3rem; font-size: 1.2rem;">Join thousands of organized
+                developers today.</p>
+            <a href="#" class="btn-glow" style="padding: 1.2rem 2.5rem; font-size: 1.2rem;">
+                Install Extension
+            </a>
+            <p style="margin-top: 2rem; font-size: 0.9rem; color: var(--gray);">Open Source (MIT) • No Tracking •
+                Offline First</p>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <div class="logo" style="margin-bottom: 1rem;">
+                    <i class="fa-solid fa-layer-group"></i> TabBoard
+                </div>
+                <p style="color: var(--gray); font-size: 0.9rem;">Organize your digital life.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Product</h4>
+                <a href="#features">Features</a>
+                <a href="#productivity">Focus Mode</a>
+                <a href="#stack">Technology</a>
+            </div>
+            <div class="footer-col">
+                <h4>Resources</h4>
+                <a href="#">Documentation</a>
+                <a href="#">GitHub</a>
+                <a href="#">Changelog</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 4rem; color: var(--gray); font-size: 0.9rem;">
+            &copy; 2026 TabBoard. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+</body>
+
+</html>
